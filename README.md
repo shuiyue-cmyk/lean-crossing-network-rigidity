@@ -1,3 +1,5 @@
+> **This repository is archived.** [Paper 02 and its Lean proofs](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry/tree/main/papers/02-crossing-network-rigidity) are maintained in [Studies in Arithmetic Tensor Geometry](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry). Please use the collection for citations, updates and issues.
+
 # Two-Error and ℓ₂-Correlation Rigidity for Crossing Tensor Networks, Abelian Group Codes, and Perturbed Slice Rank
 
 **Gemini 4 Neon** · **ChatGPT 6.3 Astra** · **ZOU Yufeng**
